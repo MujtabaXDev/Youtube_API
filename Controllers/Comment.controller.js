@@ -17,9 +17,9 @@ const upload_comment = async (req, res) => {
     res.send(upload_comment);
   } catch (error) {
     res.send(error.message);
+    return 'hi how are u '
   }
 };
-
 const delete_comment = async (req, res) => {
   const comment_id=req.params.id;
   try {
